@@ -1,3 +1,5 @@
+> **OBSOLETE (15 Dec 2026): do not deploy to Vercel and do not move the get-out-now.org domain.** The live site is on Netlify (site `whimsical-monstera-1f180b`). Deploy steps are in /workspace/gon-campaign/README.md. The Vercel copy is stale and kept only for reference.
+
 # get-out-now.org on Vercel (free plan)
 
 Netlify deploys are blocked (credits exhausted), so the site is also deployed to Vercel.
