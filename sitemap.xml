@@ -67,6 +67,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/cookies"/>
   </url>
   <url>
+    <loc>https://get-out-now.org/donate</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/donate"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/donate"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-out-now.org/es/donate"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-out-now.org/pt/donate"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://get-out-now.org/ru/donate"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://get-out-now.org/uk/donate"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/donate"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/donate"/>
+  </url>
+  <url>
     <loc>https://get-out-now.org/emergency-aliyah</loc>
     <lastmod>2026-10-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/emergency-aliyah"/>
@@ -220,6 +231,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/cookies"/>
   </url>
   <url>
+    <loc>https://get-out-now.org/es/donate</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/donate"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/donate"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-out-now.org/es/donate"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-out-now.org/pt/donate"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://get-out-now.org/ru/donate"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://get-out-now.org/uk/donate"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/donate"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/donate"/>
+  </url>
+  <url>
     <loc>https://get-out-now.org/es/faq</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/faq"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/faq"/>
@@ -328,6 +350,17 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://get-out-now.org/uk/cookies"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/cookies"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/cookies"/>
+  </url>
+  <url>
+    <loc>https://get-out-now.org/fr/donate</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/donate"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/donate"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-out-now.org/es/donate"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-out-now.org/pt/donate"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://get-out-now.org/ru/donate"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://get-out-now.org/uk/donate"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/donate"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/donate"/>
   </url>
   <url>
     <loc>https://get-out-now.org/fr/emergency-aliyah</loc>
@@ -472,6 +505,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/cookies"/>
   </url>
   <url>
+    <loc>https://get-out-now.org/he/donate</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/donate"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/donate"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-out-now.org/es/donate"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-out-now.org/pt/donate"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://get-out-now.org/ru/donate"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://get-out-now.org/uk/donate"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/donate"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/donate"/>
+  </url>
+  <url>
     <loc>https://get-out-now.org/he/emergency-aliyah</loc>
     <lastmod>2026-10-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/emergency-aliyah"/>
@@ -606,6 +650,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/cookies"/>
   </url>
   <url>
+    <loc>https://get-out-now.org/pt/donate</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/donate"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/donate"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-out-now.org/es/donate"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-out-now.org/pt/donate"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://get-out-now.org/ru/donate"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://get-out-now.org/uk/donate"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/donate"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/donate"/>
+  </url>
+  <url>
     <loc>https://get-out-now.org/pt/faq</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/faq"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/faq"/>
@@ -694,6 +749,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/cookies"/>
   </url>
   <url>
+    <loc>https://get-out-now.org/ru/donate</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/donate"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/donate"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-out-now.org/es/donate"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-out-now.org/pt/donate"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://get-out-now.org/ru/donate"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://get-out-now.org/uk/donate"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/donate"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/donate"/>
+  </url>
+  <url>
     <loc>https://get-out-now.org/ru/faq</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/faq"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/faq"/>
@@ -780,6 +846,17 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://get-out-now.org/uk/cookies"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/cookies"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/cookies"/>
+  </url>
+  <url>
+    <loc>https://get-out-now.org/uk/donate</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/donate"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/donate"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://get-out-now.org/es/donate"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://get-out-now.org/pt/donate"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://get-out-now.org/ru/donate"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://get-out-now.org/uk/donate"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/donate"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/donate"/>
   </url>
   <url>
     <loc>https://get-out-now.org/uk/faq</loc>
