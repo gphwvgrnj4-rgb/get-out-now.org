@@ -23,6 +23,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/about"/>
   </url>
   <url>
+    <loc>https://get-out-now.org/aliyah-documents-checklist</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/aliyah-documents-checklist"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/aliyah-documents-checklist"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/aliyah-documents-checklist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/aliyah-documents-checklist"/>
+  </url>
+  <url>
     <loc>https://get-out-now.org/aliyah-from-france-uk-us</loc>
     <lastmod>2026-10-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/aliyah-from-france-uk-us"/>
@@ -308,6 +316,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/about"/>
   </url>
   <url>
+    <loc>https://get-out-now.org/fr/aliyah-documents-checklist</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/aliyah-documents-checklist"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/aliyah-documents-checklist"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/aliyah-documents-checklist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/aliyah-documents-checklist"/>
+  </url>
+  <url>
     <loc>https://get-out-now.org/fr/aliyah-from-france-uk-us</loc>
     <lastmod>2026-10-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/aliyah-from-france-uk-us"/>
@@ -473,6 +489,14 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://get-out-now.org/uk/about"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/about"/>
+  </url>
+  <url>
+    <loc>https://get-out-now.org/he/aliyah-documents-checklist</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://get-out-now.org/aliyah-documents-checklist"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://get-out-now.org/fr/aliyah-documents-checklist"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://get-out-now.org/he/aliyah-documents-checklist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://get-out-now.org/aliyah-documents-checklist"/>
   </url>
   <url>
     <loc>https://get-out-now.org/he/aliyah-from-within-israel</loc>
